@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">AndroidMaster</string>
+    <string name="HelloWorld">Hello World</string>
+    <string name="Pulsar">Pulse aquí</string>
+    <string name="EscribirNombre">Escribe tu nombre</string>
+    <string name="SaluteApp">SaluteApp</string>
+    <string name="IMCApp">IMC APP</string>
+    <string name="Hombre">Hombre</string>
+    <string name="Mujer">Mujer</string>
+    <string name="Altura">Altura</string>
+    <string name="HeightNumber">120 cm</string>
+    <string name="Weight">Peso</string>
+    <string name="NumberWeight">60</string>
+    <string name="NumberAge">25</string>
+    <string name="Age">Edad</string>
+    <string name="CalculateIMC">Calcular</string>
+    <string name="ResultIMC">Tu resultado</string>
+    <string name="re_calculate">Re-Calcular</string>
+    <string name="ErrorIMC">Error</string>
+    <string name="TODOApp">TODO App</string>
+    <string name="ToDoList_title">Bienvenido</string>
+    <string name="to_do_categories">Categorías:</string>
+    <string name="to_do_tasks">Tareas:</string>
+
+    <string name="title_bajo_peso">Bajo peso</string>
+    <string name="description_bajo_peso">Estás por debajo de lo óptimo para tu peso y altura.</string>
+
+    <string name="title_peso_normal">Normal</string>
+    <string name="description_peso_normal">Estás en lo óptimo para tu peso y altura.</string>
+
+    <string name="title_sobrepeso">Sobrepeso</string>
+    <string name="description_sobrepeso">Estás por encima de lo óptimo para tu peso y altura.</string>
+
+    <string name="title_obesidad">Obesidad</string>
+    <string name="description_obesidad">Estás MUY por encima de lo óptimo para tu peso y altura.</string>
+
+    <string name="rsDescription">RangeSlider para indicar la altura entre 120 y 200 centímetros</string>
+    <string name="add_weight">Agregar peso</string>
+    <string name="remove_weight">Quitar peso</string>
+    <string name="add_age">Agregar edad</string>
+    <string name="remove_age">Quitar edad</string>
+
+    <string name="fabDescription">Botón para añadir tareas</string>
+
+    <string name="dialog_hint_task">Añade la tarea</string>
+    <string name="business_task">Negocios</string>
+    <string name="personal_task">Personal</string>
+    <string name="other_task">Otros</string>
+    <string name="adding_tasks">Crear tarea</string>
+
+    <string name="HeroApp">Hero App</string>
+    <string name="intelligence">Intelligence</string>
+    <string name="strength">Strength</string>
+    <string name="speed">Speed</string>
+    <string name="durability">Durability</string>
+    <string name="power">Power</string>
+    <string name="combat">Combat</string>
+
+    <string name="Settings">Settings</string>
+    <string name="DarkModeTitle">Modo oscuro</string>
+    <string name="DescriptionDarkMode">Activa el modo oscuro para un cambio visual</string>
+    <string name="BluetoothTitle">Activar Bluetooth</string>
+    <string name="DescriptionBluetooth">Conecta periféricos sin cables</string>
+    <string name="SoundTitle">Subir/Bajar volumen</string>
+    <string name="Vibration">Vibrar en las llamadas</string>
+
+</resources>

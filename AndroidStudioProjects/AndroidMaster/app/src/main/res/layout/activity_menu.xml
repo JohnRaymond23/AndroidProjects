@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_margin="16dp"
+    android:orientation="vertical"
+    android:paddingTop="15dp"
+    tools:context=".MenuActivity">
+
+    <Button
+        android:id="@+id/btnSaluteApp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/SaluteApp"
+        />
+
+
+    <Button
+        android:id="@+id/btnIMCApp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/IMCApp"
+        />
+
+    <Button
+        android:id="@+id/btnTODO"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/TODOApp"
+        />
+
+    <Button
+        android:id="@+id/btnHeroApp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/HeroApp"
+        />
+
+    <Button
+        android:id="@+id/btnSettings"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/Settings"
+        />
+
+</LinearLayout>
